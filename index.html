@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Flower Shop</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">My flower shop</div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#bouquets">Bouquets</a></li>
+            <li><a href="#prices">Price List</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+    <header class="page-header" id="home">
+        <h1>Flowers Make Every Moment Special</h1>
+        <p>Beautiful flowers for birthdays, celebrations, and simple everyday surprises.</p>
+        <a href="#bouquets" class="btn">View Our Bouquets</a>
+    </header>
+    <main>
+        <section class="section" id="about">
+            <h2>About Our Flower Shop</h2>
+            <div class="about">
+                <img src="images/peony-bouquet.jpg" alt="Pink peony flower bouquet">
+                <div class="about-text">
+                    <p>My flower shop We are a small flower shop that offers lovely bouquets for different occasions. We believe that flowers are a simple way to show love, care, and appreciation.</p>
+                    <p>Our bouquets are prepared with care. You can also visit
+                        <a href="https://www.teleflora.com/" target="_blank">Teleflora</a>
+                        to learn more about flower arrangements.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="bouquets">
+            <h2>Our Featured Bouquets</h2>
+            <div class="cards">
+
+                <div class="card">
+                    <img src="images/pink-lily-bouquet.jpg" alt="Pink and white lily bouquet">
+                    <div class="card-body">
+                        <h3>Pink Lily Bouquet</h3>
+                        <p>A sweet and elegant bouquet for someone special.</p>
+                        <a href="#contact" class="btn">Order Now</a>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="images/sunflower-bouquet.jpg" alt="Yellow sunflower bouquet">
+                    <div class="card-body">
+                        <h3>Sunny Sunflowers</h3>
+                        <p>Bright sunflowers that bring happiness and warmth.</p>
+                        <a href="#contact" class="btn">Order Now</a>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="images/white-daisy-bouquet.jpg" alt="White daisy bouquet">
+                    <div class="card-body">
+                        <h3>White Daisy Bouquet</h3>
+                        <p>Simple and fresh flowers for any kind of day.</p>
+                        <a href="#contact" class="btn">Order Now</a>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+        <section class="section" id="prices">
+            <h2>Bouquet Price List</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Bouquet</th>
+                        <th>Description</th>
+                        <th>Price</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Pink Lily Bouquet</td>
+                        <td>Pink lilies</td>
+                        <td>₱850</td>
+                    </tr>
+                    <tr>
+                        <td>Sunny Sunflowers</td>
+                        <td>yellow sunflowers</td>
+                        <td>₱650</td>
+                    </tr>
+                    <tr>
+                        <td>White Daisy Bouquet</td>
+                        <td>Small white daisy</td>
+                        <td>₱550</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section class="section" id="contact">
+            <h2>Place an Order</h2>
+            <form class="contact-form">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" placeholder="Enter your name" required>
+
+                <label for="email">Email</label>
+                <input type="email" id="email" placeholder="Enter your email" required>
+
+                <label for="topic">Bouquet Choice</label>
+                <select id="topic">
+                    <option>Pink Lily Bouquet</option>
+                    <option>Sunny Sunflowers bouquet</option>
+                    <option>White Daisy Bouquet</option>
+                    
+                </select>
+                <button type="submit" class="btn">Send Order</button>
+            </form>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <p>&copy; My flowet shop
+        </p>
+        <p>
+            <a href="#home">Home</a> |
+            <a href="#about">About</a> |
+            <a href="#contact">Contact</a>
+        </p>
+    </footer>
+
+</body>
+</html>

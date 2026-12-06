@@ -1,0 +1,250 @@
+/* 1. BASIC RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+    color: #493b42;
+    background-color: #fff7f8;
+}
+
+a {
+    color: #b84f73;
+}
+
+/* 2. NAVBAR */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #633d50;
+    padding: 15px 40px;
+    position: sticky;
+    top: 0;
+}
+
+.logo {
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+}
+
+.nav-links a:hover {
+    color: #ffd6e2;
+}
+
+/* 3. PAGE HEADER */
+.page-header {
+    background-color: #d98da7;
+    color: white;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.page-header h1 {
+    font-size: 38px;
+    margin-bottom: 10px;
+}
+
+.page-header p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+/* 4. BUTTON */
+.btn {
+    display: inline-block;
+    background-color: #8f4d68;
+    color: white;
+    padding: 10px 22px;
+    border: none;
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background-color: #633d50;
+}
+
+/* 5. BODY SECTIONS */
+.section {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: white;
+    border-radius: 8px;
+}
+
+.section h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #633d50;
+}
+
+/* 6. ABOUT SECTION */
+.about {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+}
+
+.about img {
+    width: 45%;
+    border-radius: 8px;
+}
+
+.about-text p {
+    margin-bottom: 15px;
+}
+
+/* 7. BOUQUET CARDS */
+.cards {
+    display: flex;
+    gap: 20px;
+}
+
+.card {
+    flex: 1;
+    background-color: white;
+    border: 1px solid #ead6de;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    display: block;
+}
+
+.card-body {
+    padding: 20px;
+}
+
+.card-body h3 {
+    margin-bottom: 10px;
+    color: #633d50;
+}
+
+.card-body p {
+    margin-bottom: 15px;
+}
+
+/* 8. PRICE TABLE */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid #ead6de;
+    padding: 12px;
+    text-align: left;
+}
+
+th {
+    background-color: #633d50;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background-color: #fff0f4;
+}
+
+.small-note {
+    margin-top: 15px;
+    font-size: 13px;
+    color: #806b74;
+}
+
+/* 9. CONTACT FORM */
+.contact-form {
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+.contact-form label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.contact-form input,
+.contact-form select,
+.contact-form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 18px;
+    border: 1px solid #d9bdc8;
+    border-radius: 5px;
+    font-size: 16px;
+    font-family: inherit;
+}
+
+/* 10. FOOTER */
+.footer {
+    background-color: #633d50;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+.footer a {
+    color: #ffd6e2;
+    text-decoration: none;
+}
+
+/* 11. MOBILE VIEW */
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .about,
+    .cards {
+        flex-direction: column;
+    }
+
+    .about img {
+        width: 100%;
+    }
+
+    .section {
+        margin: 20px 12px;
+        padding: 20px;
+    }
+
+    .page-header h1 {
+        font-size: 30px;
+    }
+
+    table {
+        font-size: 13px;
+    }
+}
